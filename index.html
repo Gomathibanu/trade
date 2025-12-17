@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gomathi Trades</title>
+  <!-- ✅ Correct way to load CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🛒 Gomathi Trades</h1>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#order">Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Best Deals on Quality Products</h2>
+    <p>Order now and get fast delivery!</p>
+  </section>
+
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://picsum.photos/300/200?random=1" alt="Product 1">
+        <h3>Product 1</h3>
+        <p>₹500</p>
+        <button onclick="addToOrder('Product 1', 500)">Add to Order</button>
+      </div>
+      <div class="product">
+        <img src="https://picsum.photos/300/200?random=2" alt="Product 2">
+        <h3>Product 2</h3>
+        <p>₹750</p>
+        <button onclick="addToOrder('Product 2', 750)">Add to Order</button>
+      </div>
+      <div class="product">
+        <img src="https://picsum.photos/300/200?random=3" alt="Product 3">
+        <h3>Product 3</h3>
+        <p>₹1200</p>
+        <button onclick="addToOrder('Product 3', 1200)">Add to Order</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="order">
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+      <label>Name:</label>
+      <input type="text" name="name" required>
+      <label>Email:</label>
+      <input type="email" name="email" required>
+      <label>Phone:</label>
+      <input type="text" name="phone" required>
+      <label>Selected Products:</label>
+      <textarea id="orderDetails" name="orderDetails" readonly></textarea>
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <footer id="contact">
+    <p>📧 gomathi.trades@example.com | 📞 +91-9876543210</p>
+    <p>&copy; 2025 Gomathi Trades</p>
+  </footer>
+
+  <!-- ✅ Correct way to load JS -->
+  <script src="script.js"></script>
+</body>
+</html>
